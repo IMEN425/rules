@@ -1,0 +1,84 @@
+/* Reset عام */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Header */
+.home-page header {
+  background-color: rgb(9, 9, 9, 0.95);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  position: relative;
+}
+
+.home-page .logo {
+  position: absolute;
+  right: 20px;
+}
+
+.home-page .logo img {
+  width: 80px;
+  height: 10px auto;
+  position: relative;
+  top: -10px;
+  left: 60px;
+}
+
+.home-page .text-container {
+  text-align: center;
+}
+
+.home-page .title {
+  color: rgb(100, 5, 5);
+  font-size: 44px;
+  font-weight: bold;
+}
+.home-page .subtitle {
+  color: rgb(26, 139, 43);
+  font-size: 20px;
+  margin-top: 10px;
+}
+
+.home-page nav {
+  display: flex;
+  gap: 40px;
+  text-decoration: none;
+  background-color: rgb(95, 5, 5);
+  margin: 20px;
+  padding: 30px;
+  position: relative;
+  top: -19px;
+  padding-bottom: 30px;
+  justify-content: flex-start;
+  color;
+}
+.home-page .nav-link {
+  color: beige;
+  text-decoration: none;
+  font-weight: 600;
+}
+.home-page .search-box {
+  margin: 20px;
+  text-align: center;
+}
+
+.home-page .search-box input {
+  padding: 10px;
+  width: 250px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.home-page .search-box button {
+  padding: 10px 15px;
+  margin-left: 10px;
+  border-radius: 5px;
+  border: none;
+  background-color: rgb(95, 5, 5);
+  color: beige;
+  cursor: pointer;
+}
